@@ -1,6 +1,6 @@
 # E-Commerce Customer Churn Prediction & Analytics Dashboard
 
-> **Live Demo:** [Open App on Streamlit Community Cloud](YOUR_STREAMLIT_URL_HERE)
+> **Live Demo:** [Open App on Streamlit Community Cloud](https://ecommerce-churn-analytics.streamlit.app)
 
 ---
 
